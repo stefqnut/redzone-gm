@@ -1,0 +1,10 @@
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14634) : error 035: argument type mismatch (argument 2)
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14636) : warning 217: loose indentation
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14636) : warning 202: number of arguments does not match definition
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14636) : warning 202: number of arguments does not match definition
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14638) : error 035: argument type mismatch (argument 2)
+C:\Users\Cole\Desktop\VX-RP 2 [Window Edit]\gamemodes\vx-rp.pwn(14648) : error 035: argument type mismatch (argument 2)
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2006, ITB CompuPhase
+
+
+3 Errors.
